@@ -1,4 +1,4 @@
-Adaptive Workload-Aware Index Tuning for PostgreSQL
+#Adaptive Workload-Aware Index Tuning for PostgreSQL
 An adaptive database index tuning system that analyzes SQL workloads, generates candidate indexes, estimates their performance benefits, and selects an optimized index configuration under storage and workload constraints.
 
 Overview
